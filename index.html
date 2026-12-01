@@ -1,406 +1,567 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <title>(주)해강엔지니어링 | 수자원·방재 전문 엔지니어링</title>
-  <meta name="description" content="(주)해강엔지니어링 — 하천·소하천 기본계획 및 실시설계, 재해영향평가(재평/소규모재해영향평가), 자연재해저감종합계획, 풍수해 생활권 정비, AI·API 활용 분석평가 용역" />
-  <meta name="keywords" content="하천, 소하천, 하천기본계획, 하천실시설계, 기본계획, 실시설계, 재해영향평가, 재평, 소규모재해영향평가, 소규모재평, 방재, 재해, 분석평가, 분석평가용역, 소규모공공시설, 풍수해, 풍수해생활권, 자연재해, 자연재해저감종합계획, AI, AI 활용, API, API 활용" />
-  <meta name="robots" content="index, follow" />
+  <title>(주)해강엔지니어링 | 하천·방재 엔지니어링</title>
+  <meta name="description" content="(주)해강엔지니어링은 하천기본계획, 하천 실시설계, 재해영향평가, 자연재해저감종합계획을 수행하는 수자원·방재 엔지니어링 회사입니다.">
+  <meta name="robots" content="index, follow">
+  <meta name="naver-site-verification" content="1264da2c04fe12314c1f970ec2c91d82591c8bd0">
 
-  <!-- ✅ 네이버 소유권 확인 -->
-  <meta name="naver-site-verification" content="1264da2c04fe12314c1f970ec2c91d82591c8bd0" />
+  <link rel="canonical" href="https://haegangeng.github.io/">
+  <link rel="icon" type="image/png" href="assets/haegang-logo.png">
+  <link rel="apple-touch-icon" href="assets/haegang-logo.png">
 
-  <link rel="canonical" href="https://haegangeng.github.io/" />
-  <link rel="icon" href="assets/favicon.ico">
-  <link rel="apple-touch-icon" href="assets/icon-192.png">
-  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://haegangeng.github.io/sitemap.xml" />
+  <meta property="og:site_name" content="(주)해강엔지니어링">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://haegangeng.github.io/">
+  <meta property="og:title" content="(주)해강엔지니어링 — 하천·방재 엔지니어링">
+  <meta property="og:description" content="하천기본계획, 하천 실시설계, 재해영향평가, 자연재해저감종합계획">
+  <meta property="og:image" content="https://haegangeng.github.io/assets/og-haegang-1200x630.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#172B55">
 
-  <!-- Open Graph -->
-  <meta property="og:site_name" content="(주)해강엔지니어링" />
-  <meta property="og:locale" content="ko_KR" />
-  <meta property="og:title" content="(주)해강엔지니어링" />
-  <meta property="og:description" content="수자원·방재 전문 엔지니어링 — 하천/소하천 기본계획·실시설계, 재해영향평가, 자연재해저감종합계획, 풍수해 생활권, AI·API 활용 분석평가" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://haegangeng.github.io/" />
-  <meta property="og:image" content="https://haegangeng.github.io/assets/og-haegang-1200x630.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:type" content="image/jpeg" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="(주)해강엔지니어링" />
-  <meta name="twitter:description" content="수자원·하천·방재 분야 전문회사" />
-  <meta name="twitter:image" content="https://haegangeng.github.io/assets/og-haegang-1200x630.jpg" />
-
-  <meta name="theme-color" content="#0b5cff" />
-
-  <!-- 구조화 데이터 (Organization + WebSite + SearchAction) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "name": "해강엔지니어링",
-        "url": "https://haegangeng.github.io/",
-        "logo": "https://haegangeng.github.io/assets/haegang-logo.png",
-        "email": "bycho@kakao.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "KR",
-          "addressRegion": "경기도",
-          "addressLocality": "의왕시",
-          "streetAddress": "광진말로 54, 의왕스마트시티퀀텀 제10층 제A1007"
-        },
-        "keywords": [
-          "하천","소하천","하천기본계획","하천실시설계","기본계획","실시설계",
-          "재해영향평가","재평","소규모재해영향평가","소규모재평",
-          "방재","재해","분석평가","분석평가용역","소규모공공시설",
-          "풍수해","풍수해생활권","자연재해","자연재해저감종합계획",
-          "AI","AI 활용","API","API 활용"
-        ],
-        "sameAs": []
-      },
-      {
-        "@type": "WebSite",
-        "name": "해강엔지니어링",
-        "url": "https://haegangeng.github.io/",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://haegangeng.github.io/search?q={query}",
-          "query-input": "required name=query"
-        }
-      }
-    ]
+    "@type": "Organization",
+    "name": "(주)해강엔지니어링",
+    "alternateName": "Haegang Engineering Co., Ltd.",
+    "url": "https://haegangeng.github.io/",
+    "logo": "https://haegangeng.github.io/assets/haegang-logo.png",
+    "email": "bycho@kakao.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "KR",
+      "addressRegion": "경기도",
+      "addressLocality": "의왕시",
+      "streetAddress": "광진말로 54, 의왕스마트시티퀀텀 제10층 제A1007"
+    }
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-
-  <style>
-    :root{
-      --bg:#ffffff; --text:#101320; --muted:#5d6470;
-      --primary:#0b5cff; --primary-2:#083db3;
-      --card:#f6f8ff; --line:#e8ecf8;
-      --radius:18px;
-    }
-    *{ box-sizing:border-box }
-    html,body{
-      margin:0; padding:0;
-      font-family:'Noto Sans KR',system-ui,-apple-system,Segoe UI,Roboto,Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-      color:var(--text); background:var(--bg);
-      scroll-behavior:smooth;
-    }
-    a{ color:inherit; text-decoration:none }
-    .container{ max-width:1100px; margin:0 auto; padding:0 20px }
-
-    /* 헤더 */
-    header{
-      position:sticky; top:0; z-index:50;
-      border-bottom:1px solid var(--line);
-      background:rgba(255,255,255,.85);
-      background: color-mix(in oklab, white 72%, transparent);
-      backdrop-filter:saturate(150%) blur(8px);
-    }
-    .nav{ display:flex; align-items:center; justify-content:space-between; height:72px }
-    .brand{ display:flex; gap:12px; align-items:center }
-    .brand img{ height:60px; width:auto }
-    .brand h1{ font-size:20px; margin:0; font-weight:700; letter-spacing:-0.2px }
-    nav ul{ display:flex; gap:18px; list-style:none; margin:0; padding:0 }
-    nav a{
-      padding:8px 10px; border-radius:10px; font-weight:500;
-      display:inline-flex; align-items:center; min-height:36px;
-    }
-    nav a:hover{ background:var(--card) }
-
-    /* 히어로 */
-    .hero{
-      padding:84px 0 60px;
-      background: radial-gradient(1200px 400px at 20% -10%, #eaf0ff 0%, #fff 60%) no-repeat;
-      border-bottom:1px solid var(--line);
-    }
-    .hero h2{
-      font-size:clamp(32px, 4.2vw, 44px);
-      line-height:1.15; margin:0 0 16px; word-break:keep-all;
-      letter-spacing:-0.3px; text-wrap:balance;
-    }
-    .hero p{ color:var(--muted); font-size:18px; margin:0 0 30px; max-width:58ch; word-break:keep-all; overflow-wrap:anywhere;
-    }
-    .hero .cta{ display:flex; gap:12px; flex-wrap:wrap }
-    .btn{
-      display:inline-flex; align-items:center; justify-content:center; gap:8px;
-      padding:12px 18px; border-radius:14px;
-      border:1px solid var(--line); background:#fff; font-weight:700;
-      transition:transform .05s ease, box-shadow .2s ease, filter .15s ease;
-    }
-    .btn.primary{
-      background:var(--primary); border-color:var(--primary); color:#fff;
-      box-shadow:0 6px 18px rgba(11,92,255,.18);
-    }
-    .btn:hover{ filter:brightness(1.02); box-shadow:0 10px 26px rgba(11,92,255,.20); }
-    .btn:active{ transform:translateY(1px) scale(.997); }
-
-    /* 섹션/카드 */
-    section{ scroll-margin-top:80px }
-    .section{ padding:72px 0; border-top:1px solid var(--line) }
-    .grid{ display:grid; gap:18px }
-    @media (min-width:900px){ .grid.cols-3{ grid-template-columns:repeat(3,1fr) } }
-
-    .card{
-      background:var(--card);
-      border:1px solid var(--line);
-      border-radius:var(--radius);
-      padding:18px;
-      box-shadow:0 8px 24px rgba(10,30,120,.06);
-      transition: box-shadow .25s ease, transform .05s ease;
-    }
-    .card:hover{ box-shadow:0 12px 30px rgba(10,30,120,.10) }
-    .card h3{ margin:0 0 8px; font-size:18px; letter-spacing:-0.2px }
-    .card p{ margin:0; color:var(--muted) }
-
-    .pill{
-      display:inline-block; font-size:12px; padding:6px 10px;
-      border-radius:999px; background:#fff; border:1px solid var(--line);
-      color:var(--muted); margin-right:6px
-    }
-
-    footer{ padding:40px 0; border-top:1px solid var(--line); color:var(--muted) }
-    .mini{ font-size:13px; line-height:1.6 }
-    /* ✅ 이모지 폰트 스택 보강 */
-    .emoji{
-      font-family: "Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol",
-                   "Noto Color Emoji","EmojiOne Color","Twemoji Mozilla",
-                   "Noto Sans KR",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-      font-size:1.05em; vertical-align:-0.15em; margin-right:.35em;
-    }
-
-    /* 포커스 접근성 */
-    a:focus-visible, button:focus-visible{
-      outline:2px solid var(--primary);
-      outline-offset:2px;
-      border-radius:12px;
-    }
-
-    /* ===== 모바일(≤640px) ===== */
-    @media (max-width:640px){
-      header .container{
-        padding-left:  calc(clamp(24px, 7vw, 32px) + env(safe-area-inset-left));
-        padding-right: calc(clamp(24px, 7vw, 32px) + env(safe-area-inset-right));
-      }
-      .container{
-        padding-left:  calc(clamp(24px, 7vw, 32px) + env(safe-area-inset-left));
-        padding-right: calc(clamp(24px, 7vw, 32px) + env(safe-area-inset-right));
-      }
-      .nav{
-        flex-direction: column; align-items: flex-start;
-        gap: 6px; height: auto; padding: 10px 0;
-      }
-      .brand img{ height:40px } .brand h1{ font-size:16px }
-      header nav{ width:100% }
-      header nav ul{
-        display:flex; flex-wrap:wrap; column-gap:16px; row-gap:8px;
-        margin:0; padding:4px 0 0;
-      }
-      header nav a{
-        white-space:nowrap; word-break:keep-all;
-        padding:6px 0; display:inline-flex;
-      }
-      .hero.container{
-        padding-left:  calc(clamp(24px, 7vw, 32px) + env(safe-area-inset-left));
-        padding-right: calc(clamp(24px, 7vw, 32px) + env(safe-area-inset-right));
-        padding-top:68px; padding-bottom:44px;
-      }
-      .hero h2{ font-size: clamp(24px, 6.2vw, 32px); line-height:1.28; max-width:24ch }
-      .hero p{ font-size:15px; max-width:38ch; margin-top:10px }
-      .btn{ padding:14px 18px }
-      .hero .cta{ gap:14px }
-    }
-    @media (max-width:380px){
-      .hero .cta{ flex-direction:column }
-      .hero .cta .btn{ width:100% }
-    }
-    @media (min-width:600px) and (max-width:899px){
-      .grid.cols-3{ grid-template-columns:repeat(2,1fr) }
-    }
-    html,body{ overflow-x:hidden }
-  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <!-- 헤더 -->
-  <header>
-    <div class="container nav">
-      <div class="brand">
-        <img src="assets/haegang-logo.png" alt="해강엔지니어링 로고" loading="lazy" />
-        <h1>(주)해강엔지니어링</h1>
-      </div>
-      <nav aria-label="주 메뉴">
-        <ul>
-          <li><a href="#about"><span class="emoji" aria-hidden="true">🏢</span>회사소개</a></li>
-          <li><a href="#services"><span class="emoji" aria-hidden="true">🛠️</span>사업분야</a></li>
-          <li><a href="#rnd"><span class="emoji" aria-hidden="true">🔬</span>기술연구</a></li>
-          <li><a href="#careers"><span class="emoji" aria-hidden="true">👥</span>인재채용</a></li>
-          <li><a href="#board"><span class="emoji" aria-hidden="true">🧾</span>게시판</a></li>
-        </ul>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="brand" href="#main">
+        <img src="assets/haegang-logo.png" alt="" width="40" height="40">
+        <span>(주)해강엔지니어링</span>
+      </a>
+      <nav class="nav" aria-label="주 메뉴">
+        <a href="#services">사업분야</a>
+        <a href="#research">기술연구</a>
+        <a href="#careers">인재채용</a>
+        <a href="#contact">문의</a>
       </nav>
     </div>
   </header>
 
-  <!-- 히어로 -->
-  <main>
-    <section class="hero container">
-      <h2>합리적 분석, 명확한 문제 해결</h2>
-      <p>  하천·소하천 기본계획 및 실시설계, 재해영향평가(재해영향성검토<wbr>·<wbr>재해영향평가), 자연재해저감종합계획, 풍수해생활권 정비사업 등 — AI<wbr>·<wbr>API를 활용한 데이터 기반 <strong>분석평가</strong>를 수행</p>
-      <div class="cta">
-        <a class="btn primary" href="#services"><span class="emoji" aria-hidden="true">📘</span>사업분야 보기</a>
-        <a class="btn" href="#contact"><span class="emoji" aria-hidden="true">✉️</span>문의하기</a>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <h1>(주)해강엔지니어링</h1>
+        <ul class="lead ticks">
+          <li>치수·이수·하천환경을 종합적으로 고려한 계획</li>
+          <li>하천기본계획, 하천환경정비사업 실시설계, 재해영향평가, 자연재해저감종합계획 등 수행</li>
+        </ul>
+        <p class="hero__cta">
+          <a class="btn" href="#contact">문의 메일 보내기</a>
+          <a class="link" href="#services">사업분야 보기</a>
+        </p>
       </div>
     </section>
 
-    <!-- 회사소개 -->
-    <section id="about" class="section">
-      <div class="container">
-        <h2><span class="emoji" aria-hidden="true">🏢</span>회사소개</h2>
-        <p class="mini">(주)해강엔지니어링은 수자원 및 방재 전문 엔지니어링 기업으로서, AI·API를 적극 활용하여 과학적 분석과 축적된 실무 경험을 바탕으로 공공과 민간의 다양한 프로젝트를 수행합니다.</p>
-        <div class="card" style="margin-top:14px">
-          <span class="pill"><span class="emoji" aria-hidden="true">💧</span>수자원분야</span>
-          <span class="pill"><span class="emoji" aria-hidden="true">🛡️</span>방재분야</span>
-          <p style="margin-top:10px;color:var(--muted)">
-            주요 서비스: <strong>하천기본계획</strong>, <strong>하천실시설계</strong>, <strong>재해영향평가(재평/소규모재해영향평가)</strong>, 
-            <strong>자연재해저감종합계획</strong>, <strong>풍수해 생활권 정비</strong>, <strong>소규모공공시설</strong>,
-            <strong>AI·API 활용 분석평가 용역</strong>
-          </p>
+    <section id="services" class="band">
+      <div class="wrap band__in">
+        <h2>사업분야</h2>
+        <dl class="services">
+          <div>
+            <dt>하천기본계획</dt>
+            <dd><ul class="ticks">
+              <li>유역 분석, 홍수량·홍수위 산정</li>
+              <li>하천의 치수·이수·환경 계획 수립</li>
+            </ul></dd>
+          </div>
+          <div>
+            <dt>하천환경정비사업 실시설계</dt>
+            <dd><ul class="ticks">
+              <li>수리·수문 해석 기반 설계</li>
+              <li>치수·생태·친수 기능 통합 반영</li>
+            </ul></dd>
+          </div>
+          <div>
+            <dt>재해영향평가</dt>
+            <dd><ul class="ticks">
+              <li>개발사업의 재해 요인 정량 분석, 저감 대책 제시</li>
+              <li>재해영향성검토, 소규모재해영향평가 포함</li>
+            </ul></dd>
+          </div>
+          <div>
+            <dt>자연재해저감종합계획</dt>
+            <dd><ul class="ticks">
+              <li>지역 재해 위험도 분석</li>
+              <li>구조적·비구조적 대책, 시행 계획 수립</li>
+            </ul></dd>
+          </div>
+          <div>
+            <dt>풍수해 생활권 정비·소규모공공시설</dt>
+            <dd><ul class="ticks">
+              <li>생활권 침수 원인 분석</li>
+              <li>정비 계획, 소규모공공시설 대책 마련</li>
+            </ul></dd>
+          </div>
+          <div>
+            <dt>비상대처계획</dt>
+            <dd><ul class="ticks">
+              <li>위기 상황별 대응 체계 수립</li>
+              <li>훈련·점검 절차 마련</li>
+            </ul></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="research" class="band band--tint">
+      <div class="wrap band__in">
+        <h2>기술연구</h2>
+        <div>
+          <p class="sub">하천관련 프로그램 — 항목을 누르면 사용하는 앱 설명과 화면이 열립니다.</p>
+          <ol class="steps">
+            <li><details>
+              <summary><b>유역 조사</b><span>유역 분할, 유로연장·하천차수·종단 산정</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>유역·하천 매개변수 산정</h3>
+                  <ul class="ticks">
+                    <li>등고선·하천 중심선 도면(DXF) 입력</li>
+                    <li>하천별 유역 경계, 하천차수, 종단면도 산출</li>
+                    <li>배경지도 위 결과 확인</li>
+                  </ul>
+                  <figure><img src="assets/research/river-parameter.jpg" alt="유역·하천 매개변수 산정 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>하천 만곡도 산정</h3>
+                  <ul class="ticks">
+                    <li>구간별 만곡도(하천연장 ÷ 직선거리) 산정</li>
+                    <li>만곡도 표시 도면(DXF)·엑셀 표 저장</li>
+                  </ul>
+                  <figure><img src="assets/research/sinuosity.jpg" alt="하천 만곡도 산정 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>강우 자료 수집</b><span>기상청·환경부 관측자료 수집, 기상현황표 작성</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>기상청 시간자료 수집</h3>
+                  <ul class="ticks">
+                    <li>기상청 ASOS·AWS 시간자료 수집</li>
+                    <li>지점별 진행 상태 표시, 기존 자료와 병합</li>
+                  </ul>
+                  <figure><img src="assets/research/kma-hourly.jpg" alt="기상청 시간자료 수집 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>기상청 ASOS 일자료 수집</h3>
+                  <ul class="ticks">
+                    <li>공공데이터포털 ASOS 일자료 수집</li>
+                    <li>지점·연도별 엑셀 저장</li>
+                  </ul>
+                  <figure><img src="assets/research/asos-daily.jpg" alt="기상청 ASOS 일자료 수집 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>기상청 ASOS 월별 집계</h3>
+                  <ul class="ticks">
+                    <li>일자료로 항목별 월·연 통계 집계</li>
+                    <li>월 강수량 합계표 작성</li>
+                  </ul>
+                  <figure><img src="assets/research/asos-monthly.jpg" alt="기상청 ASOS 월별 집계 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>수문자료 수집(ASOS·AWS·환경부)</h3>
+                  <ul class="ticks">
+                    <li>기상청 ASOS·AWS, 환경부 관측자료를 시간·일·월 단위로 수집</li>
+                    <li>연도별 누적 저장소 운영</li>
+                  </ul>
+                  <figure><img src="assets/research/kma-climate.jpg" alt="수문자료 수집 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>기상현황표 작성</h3>
+                  <ul class="ticks">
+                    <li>지상기상월보 기준 설계보고서용 기상현황표 작성</li>
+                    <li>관측지점·기간·항목(기온·습도·증발·강수·바람 등) 선택</li>
+                  </ul>
+                  <figure><img src="assets/research/climate-table.jpg" alt="기상현황표 작성 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>확률강우량·강우강도식</b><span>연최대치 계열, 빈도해석, 산정지점별 IDF 식</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>연최대·빈도해석·강우강도식</h3>
+                  <ul class="ticks">
+                    <li>시간강우에서 지속기간별 연최대치 계열 작성</li>
+                    <li>지점빈도해석: 17개 분포, 3개 매개변수 추정법, 적합도 검정</li>
+                    <li>지역빈도해석: L-모멘트, 지역 성장곡선</li>
+                    <li>General형·전대수 6차 강우강도식</li>
+                  </ul>
+                  <figure><img src="assets/research/rfahd.jpg" alt="연최대·빈도해석·강우강도식 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>산정지점별 빈도별 IDF</h3>
+                  <ul class="ticks">
+                    <li>산정지점별 확률강우량표 입력</li>
+                    <li>빈도별 강우강도식 산정, 판독 결과 정리</li>
+                  </ul>
+                  <figure><img src="assets/research/idf.jpg" alt="산정지점별 빈도별 IDF 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>등우선법 면적확률강우량</h3>
+                  <ul class="ticks">
+                    <li>유역 경계와 확률강우량 등우선도(DXF·SHP·GRD) 중첩</li>
+                    <li>소유역·산정지점별 면적가중 평균 강우량 산정</li>
+                    <li>누락·중복·면적 검증 후 통합 엑셀 작성</li>
+                  </ul>
+                  <figure><img src="assets/research/isohyetal.jpg" alt="등우선법 면적확률강우량 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>설계강우 시간분포</b><span>Huff 4분위법 설계강우 작성</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>Huff 4분위 강우 시간분포</h3>
+                  <ul class="ticks">
+                    <li>연속 강우에서 강우사상 분리(MIT 기준)</li>
+                    <li>최대강우강도 위치로 1~4분위 분류</li>
+                    <li>무차원 누가곡선, 6차 다항 회귀식 산정</li>
+                    <li>확률강우량을 설계 시간분포로 배분</li>
+                  </ul>
+                  <figure><img src="assets/research/huff.jpg" alt="Huff 4분위 강우 시간분포 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>유역 특성인자</b><span>소유역별 CN, Clark·Muskingum 유출 매개변수</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>유역 CN·유출계수 산정</h3>
+                  <ul class="ticks">
+                    <li>유역 경계·토양도·토지피복도 중첩</li>
+                    <li>소유역별 CNII·CNIII, 합리식 유출계수 C 산정</li>
+                    <li>지도·결과표 출력</li>
+                  </ul>
+                  <figure><img src="assets/research/cn.jpg" alt="유역 CN·유출계수 산정 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>유역 특성인자 통합 산정</h3>
+                  <ul class="ticks">
+                    <li>유역정보를 바탕으로 CN·하천 매개변수 동시 산정</li>
+                    <li>Clark 도달시간·저류상수 산정</li>
+                    <li>Muskingum K·x 산정</li>
+                    <li>소유역 면적·구분, 지점별 제원 정리</li>
+                  </ul>
+                  <figure><img src="assets/research/watershed.jpg" alt="유역 특성인자 통합 산정 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>HEC-1 홍수량 산정</b><span>빈도·지속기간별 계산, 임계지속기간 판정, 관측소 개수 제한 해제</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>HEC-1 홍수량 계산</h3>
+                  <ul class="ticks">
+                    <li>HEC-1 v4.1 공식 실행 파일·파이썬 엔진 비교 계산</li>
+                    <li>첨두유량 요약, 임계지속기간 비교표</li>
+                    <li>수문곡선 엑셀·그래프 출력</li>
+                  </ul>
+                  <figure><img src="assets/research/hec1.jpg" alt="HEC-1 홍수량 계산 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>HEC-1 관측소 확장 모드</h3>
+                  <ul class="ticks">
+                    <li>공식 HEC-1 v4.1 한도: 총우량 관측소 70개, 기록 우량관측소 15개</li>
+                    <li>파이썬 엔진 확장 모드: 관측소 개수 제한 없음(한도를 정하면 공식값 이상으로 설정)</li>
+                  </ul>
+                </article>
+                <article class="app">
+                  <h3>유역 모식도 작도</h3>
+                  <ul class="ticks">
+                    <li>유역 연결정보로 HEC-1 계통도 형식의 모식도 자동 작도</li>
+                    <li>소유역·합성·하도추적·저수지 등 구성요소 편집</li>
+                  </ul>
+                  <figure><img src="assets/research/schematic.jpg" alt="유역 모식도 작도 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>HEC-RAS 홍수위 산정</b><span>측량 횡단으로 지형자료 작성, 계산 결과 정리</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>측량 횡단 → HEC-RAS 지형자료</h3>
+                  <ul class="ticks">
+                    <li>측량 엑셀(횡단)·하천 중심선·횡단측선 도면 입력</li>
+                    <li>측점별 단면 배치, 하천 거리 기준 측점 번호 부여</li>
+                    <li>교량·보 등 구조물 단면 반영</li>
+                    <li>HEC-RAS 지형자료(g01)·프로젝트·검토용 도면, 문제 단면 요약 작성</li>
+                  </ul>
+                  <figure><img src="assets/research/ras-g01.jpg" alt="측량 횡단 → HEC-RAS 지형자료 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>HEC-RAS 결과 정리</h3>
+                  <ul class="ticks">
+                    <li>지형·계산 결과 HDF 파일 자동 인식</li>
+                    <li>단면별 홍수위·수리량 엑셀 정리</li>
+                    <li>구조물 측점 정리, 수위 역전 보정 선택</li>
+                  </ul>
+                  <figure><img src="assets/research/ras-hdf.jpg" alt="HEC-RAS 결과 정리 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>조위 조화분석</h3>
+                  <ul class="ticks">
+                    <li>조위 관측자료 조화분석, 조화상수 산출</li>
+                    <li>국립해양조사원 기준 조석기준면·조석형태수 계산</li>
+                    <li>조석 예측, 하구 하류단 경계조건 검토</li>
+                  </ul>
+                  <figure><img src="assets/research/tide.jpg" alt="조위 조화분석 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>이수 분석</b><span>장기유출, 하천수 이용, 지하수시설 현황</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>장기유출 분석</h3>
+                  <ul class="ticks">
+                    <li>기상자료 수집, Penman 증발산량 산정</li>
+                    <li>SMTANK 입력 작성·실행·결과 정리</li>
+                    <li>연최소치 계열 빈도해석으로 갈수량 산정</li>
+                  </ul>
+                  <figure><img src="assets/research/longterm.jpg" alt="장기유출 분석 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>이수 분석 자동화</h3>
+                  <ul class="ticks">
+                    <li>유황분석, 기준갈수량 산정</li>
+                    <li>취수시설 지구 귀속, 생활·농업·축산 용수 수요 산정</li>
+                    <li>용수수요 총괄, 물수지 분석</li>
+                  </ul>
+                </article>
+                <article class="app">
+                  <h3>지하수시설 조회</h3>
+                  <ul class="ticks">
+                    <li>국가지하수정보센터 지하수시설 자료를 행정구역별·수계별로 수집</li>
+                    <li>지도 표시, 엑셀·SHP·GeoJSON 저장</li>
+                  </ul>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>하천 육역화 분석</b><span>하도 안 사주·식생화 변화를 두 시기로 비교</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>하천 육역화 분석</h3>
+                  <ul class="ticks">
+                    <li>최소 10년 간격 두 시기의 하도 안 피복 변화 비교</li>
+                    <li>토지피복도·위성영상 NDVI·정사영상 판독 3가지 분석방법</li>
+                    <li>구간별 육역화율·전이행렬, 엑셀 성과표·SHP·DXF 출력</li>
+                  </ul>
+                  <figure><img src="assets/research/terrestrial.jpg" alt="하천 육역화 분석 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>하도육역화 현황 작성</h3>
+                  <ul class="ticks">
+                    <li>정사영상·위성영상·드론 자료로 대상지 경계·제원 정리</li>
+                    <li>현장조사표·현황표·위치도, 상대 NDVI 그림 작성</li>
+                  </ul>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>하상변동분석</b><span>입도·유사량 산정, HEC-RAS 하상변동 모의, 장래 하상 비교</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>하상재료 입도분석</h3>
+                  <ul class="ticks">
+                    <li>체분석 통과율로 대표입경(D10~D90 등) 산정</li>
+                    <li>HEC-RAS 하상 입도(20등급) 변환</li>
+                  </ul>
+                </article>
+                <article class="app">
+                  <h3>유사량 공식 일괄 계산</h3>
+                  <ul class="ticks">
+                    <li>GUIDE 9개 유사량 공식(Yang·Toffaleti·Einstein 등) 일괄 실행</li>
+                    <li>공식별 총유사량, 유량-유사량 곡선식 산정</li>
+                    <li>기수립 곡선과 비교, 공식 적용범위 점검</li>
+                    <li>9개 공식 파이썬 이식, 원 프로그램 출력과 대조 검증</li>
+                  </ul>
+                  <figure><img src="assets/research/guide.jpg" alt="유사량 산정 프로그램(GUIDE) 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>하상변동 대표유량</h3>
+                  <ul class="ticks">
+                    <li>일유출 시계열에서 일수별 대표유량 9구간 작성</li>
+                    <li>지점별 유입면적 배분, 모의 기간 반복 유량</li>
+                  </ul>
+                </article>
+                <article class="app">
+                  <h3>HEC-RAS 하상변동 모의 자동화</h3>
+                  <ul class="ticks">
+                    <li>유사·준정상류 입력 파일 작성, 입도 시료 단면 지정</li>
+                    <li>고정상 단면(보·낙차공 등) 판정·반영</li>
+                    <li>계산 실행·완주 확인, 하상고 진동 점검</li>
+                  </ul>
+                </article>
+                <article class="app">
+                  <h3>장래 하상경사 비교</h3>
+                  <ul class="ticks">
+                    <li>현재·장래 최심하상고 종단표 정리</li>
+                    <li>구간별 평균하상경사, 퇴적·세굴 통계 비교</li>
+                  </ul>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>재해영향평가·방재</b><span>재해 기초자료 수집, 유출·저감 검토, 재해 통계</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>재해영향평가 업무 지원</h3>
+                  <ul class="ticks">
+                    <li>사업구역 지도에 관측소·수치지도·정밀토양도·토지피복도·수치지질도 중첩</li>
+                    <li>표고·경사 분석, 토사유출량 산정</li>
+                  </ul>
+                  <figure><img src="assets/research/dia.jpg" alt="재해영향평가 업무 지원 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>재해영향평가 기초자료 수집</h3>
+                  <ul class="ticks">
+                    <li>사업구역·검토대상유역 경계로 기초자료 표·그림 일괄 수집</li>
+                  </ul>
+                </article>
+                <article class="app">
+                  <h3>재해연보 시군구별 자료</h3>
+                  <ul class="ticks">
+                    <li>행정안전부 재해연보 최근 10년자료 수집</li>
+                    <li>시군구별 우심피해 현황 표 추출·검산, 연도별 정리</li>
+                  </ul>
+                </article>
+                <article class="app">
+                  <h3>지역 급경사지 조회</h3>
+                  <ul class="ticks">
+                    <li>재난안전데이터공유플랫폼 지역 급경사지 자료 수집·검색</li>
+                    <li>사업대상지 도면과 함께 지도 표시, 엑셀 저장</li>
+                  </ul>
+                  <figure><img src="assets/research/escarpment.jpg" alt="지역 급경사지 조회 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>홍수방어등급에 따른 치수목표 설정</b><span>K-FRM 홍수위험도 평가, 피해 인벤토리 작성</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>K-FRM 홍수위험도 평가</h3>
+                  <ul class="ticks">
+                    <li>침수심·홍수 위험도 입력, 좌표계 자동 판별·통일</li>
+                    <li>건물·차량·인구·농업 자산, 피해함수·취약성 적용</li>
+                    <li>사적·공적 부문 피해액 산정, 결과 비교·보고서</li>
+                  </ul>
+                  <figure><img src="assets/research/kfrm.jpg" alt="K-FRM 홍수위험도 평가 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>K-FRM 인벤토리 작성</h3>
+                  <ul class="ticks">
+                    <li>건물·인구·차량·농업 인벤토리 4종을 QGIS 없이 작성</li>
+                  </ul>
+                  <figure><img src="assets/research/kfrm-inventory.jpg" alt="K-FRM 인벤토리 작성 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+              </div>
+            </details></li>
+            <li><details>
+              <summary><b>실시설계 지원</b><span>수량·내역 검토, 용지도·용지조서, 측점 대응</span></summary>
+              <div class="apps">
+                <article class="app">
+                  <h3>수량산출서·내역서 검토</h3>
+                  <ul class="ticks">
+                    <li>지구별 수량산출서 재집계, 총괄 집계값과 대조</li>
+                    <li>내역서 검토, 고칠 셀 위치 안내(원본 미수정)</li>
+                  </ul>
+                  <figure><img src="assets/research/boq.jpg" alt="수량산출서·내역서 검토 앱 화면" width="1440" height="900" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>용지도·용지조서 작성</h3>
+                  <ul class="ticks">
+                    <li>용지경계선·도곽과 연속지적도 중첩, 편입필지 추출</li>
+                    <li>도곽 순 일련번호 부여, 용지도 DXF·용지조서 작성</li>
+                  </ul>
+                  <figure><img src="assets/research/yongjido.jpg" alt="용지도·용지조서 작성 앱 화면" width="1440" height="680" loading="lazy"></figure>
+                </article>
+                <article class="app">
+                  <h3>기본계획·실시설계 측점 대응</h3>
+                  <ul class="ticks">
+                    <li>평면도의 기본계획·실시설계 측점 매칭</li>
+                    <li>실시 측점에 계획하상고·구조물 표시</li>
+                  </ul>
+                </article>
+              </div>
+            </details></li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <!-- 사업분야 -->
-    <section id="services" class="section">
-      <div class="container">
-        <h2><span class="emoji" aria-hidden="true">🛠️</span>사업분야</h2>
-      <div class="grid cols-3" style="margin-top:14px">
-          <article class="card">
-            <h3><span class="emoji" aria-hidden="true">🗺️</span>하천기본계획</h3>
-            <p>유역 분석, 홍수량·홍수위 산정, 정비·보전 계획 수립 등을 통합적으로 수행</p>
-          </article>
-          <article class="card">
-            <h3><span class="emoji" aria-hidden="true">🏞️</span>하천환경정비사업 실시설계</h3>
-            <p>수리·수문 해석을 기반으로 친수·생태·치수 기능을 균형 있게 고려한 실시설계 제공</p>
-          </article>
-          <article class="card">
-            <h3><span class="emoji" aria-hidden="true">📑</span>재해영향평가</h3>
-            <p>개발사업으로 인한 재해 유발 요인을 정량 분석하고 효과적인 저감 대책 제시</p>
-          </article>
-          <article class="card">
-            <h3><span class="emoji" aria-hidden="true">🧭</span>자연재해저감종합계획</h3>
-            <p>지역 재해 위험도를 분석하여 구조·비구조적 대책을 로드맵으로 제시</p>
-          </article>
-          <article class="card">
-            <h3><span class="emoji" aria-hidden="true">🚨</span>비상대처계획 수립</h3>
-            <p>위기 시나리오별 대응 체계를 구축하고 훈련·점검 프로세스를 설계</p>
-          </article>
-          <article class="card">
-            <h3><span class="emoji" aria-hidden="true">💡</span>AI·API 활용 분석평가</h3>
-            <p>AI/ 공공 API를 결합한 자동화로 정확한 분석 결과 제공</p>
-          </article>
-        </div>
-
-        <!-- 키워드 강조 섹션 -->
-        <div class="card" style="margin-top:18px">
-          <strong class="mini">관련 키워드:</strong>
-          <p class="mini" style="margin-top:6px;color:var(--muted)">
-            하천 · 소하천 · 하천기본계획 · 하천실시설계 · 기본계획 · 실시설계 · 재해영향성검토 · 재해영향평가 ·
-            방재 · 자연재해저감종합계획 · 풍수해 생활권 정비 · 소규모공공시설 · 분석평가 용역 · AI 활용 · API 활용
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 기술연구 -->
-    <section id="rnd" class="section">
-      <div class="container">
-        <h2><span class="emoji" aria-hidden="true">🔬</span>기술연구</h2>
-        <div class="card">
-          <h3>R&amp;D 방향</h3>
-          <p>HEC-RAS/HEC-HMS 고도화, API 활용 등 핵심 기술자산 연구·개발</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- 인재채용 -->
-    <section id="careers" class="section">
-      <div class="container">
-        <h2><span class="emoji" aria-hidden="true">👥</span>인재채용</h2>
-        <div class="card">
-          <p>수자원·방재 분야의 문제를 함께 해결할 임/직원 모집. 채용 공고는 본 페이지에서 수시 업데이트됩니다.</p>
-          <ul>
-            <li class="mini"><span class="emoji" aria-hidden="true">💼</span>모집 분야: 수자원분야 — 경력직 ○명(모든 직급 모집), 신입사원 ○명</li>
-            <li class="mini"><span class="emoji" aria-hidden="true">✉️</span>지원 방법: 이력서·포트폴리오 이메일 제출(haegang2022@kakao.com)</li>
+    <section id="careers" class="band">
+      <div class="wrap band__in">
+        <h2>인재채용</h2>
+        <div class="prose">
+          <p class="item-title">인재채용</p>
+          <ul class="ticks">
+            <li>수자원 분야 경력직(전 직급)·신입사원 수시 채용</li>
+            <li>이력서·포트폴리오 이메일 접수</li>
           </ul>
+          <p class="contact-line"><span class="k">이메일</span> <a class="mail" href="mailto:bycho@kakao.com?subject=%EC%9E%85%EC%82%AC%20%EC%A7%80%EC%9B%90">bycho@kakao.com</a></p>
         </div>
       </div>
     </section>
 
-    <!-- 게시판 -->
-    <section id="board" class="section">
-      <div class="container">
-        <h2><span class="emoji" aria-hidden="true">🧾</span>게시판</h2>
-        <div class="card">
-          <p class="mini" style="margin-bottom:12px">문의·의견을 남겨주세요. GitHub 계정으로 로그인하여 작성됩니다.</p>
-          <!-- Utterances (GitHub Issues 기반 댓글/게시판) -->
-          <script src="https://utteranc.es/client.js"
-                  repo="haegangeng/haegangeng.github.io"
-                  issue-term="url"
-                  label="board"
-                  theme="preferred-color-scheme"
-                  crossorigin="anonymous"
-                  async>
-          </script>
-        </div>
-      </div>
-    </section>
-
-    <!-- 문의 -->
-    <section id="contact" class="section">
-      <div class="container">
-        <h2><span class="emoji" aria-hidden="true">✉️</span>문의하기</h2>
-        <div class="card">
-          <address class="mini" style="font-style:normal">
-            <span class="emoji" aria-hidden="true">🏢</span>(주)해강엔지니어링 대표이사 박상순<br>
-            <span class="emoji" aria-hidden="true">📍</span>본사 : 경기도 의왕시 광진말로 54, 의왕스마트시티퀀텀 제10층 제A1007<br>
-            <span class="emoji" aria-hidden="true">📧</span>관리자이메일: <a href="mailto:bycho@kakao.com">bycho@kakao.com</a>
+    <section id="contact" class="band band--ink">
+      <div class="wrap band__in">
+        <h2>문의</h2>
+        <div class="prose">
+          <ul class="ticks">
+            <li>사업 문의는 이메일 접수</li>
+            <li>사업명·위치·문의 내용 기재 시 담당자 회신</li>
+          </ul>
+          <p><a class="btn btn--light" href="mailto:bycho@kakao.com?subject=%EC%82%AC%EC%97%85%20%EB%AC%B8%EC%9D%98">문의 메일 보내기</a></p>
+          <address>
+            <span class="k">이메일</span> <a href="mailto:bycho@kakao.com">bycho@kakao.com</a><br>
+            <span class="k">주소</span> 경기도 의왕시 광진말로 54, 의왕스마트시티퀀텀 제10층 제A1007
+            <a class="maplink" href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%9D%98%EC%99%95%EC%8B%9C%20%EA%B4%91%EC%A7%84%EB%A7%90%EB%A1%9C%2054" target="_blank" rel="noopener noreferrer">지도에서 보기</a>
           </address>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 푸터 -->
-  <footer>
-    <div class="container">
-      <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
-        <span class="mini">ⓒ <span id="yy"></span> Haegang Engineering Co., Ltd. All rights reserved.</span>
-        <span class="mini"><a href="/robots.txt">robots.txt</a> · <a href="/sitemap.xml">sitemap.xml</a> · 사업자정보 · 개인정보처리방침 · 이메일무단수집거부</span>
-      </div>
+  <footer class="foot">
+    <div class="wrap">
+      <dl class="corp">
+        <div><dt>상호</dt><dd>(주)해강엔지니어링</dd></div>
+        <div><dt>대표이사</dt><dd>박상순</dd></div>
+        <div><dt>주소</dt><dd>경기도 의왕시 광진말로 54, 의왕스마트시티퀀텀 제10층 제A1007</dd></div>
+      </dl>
+      <p class="copy">© Haegang Engineering Co., Ltd.</p>
     </div>
   </footer>
-
-  <script>
-    // 푸터 연도 자동 갱신
-    document.getElementById('yy').textContent = new Date().getFullYear();
-
-    // 부드러운 스크롤 (구형 브라우저 보강)
-    document.querySelectorAll('a[href^="#"]').forEach(a=>{
-      a.addEventListener('click', e=>{
-        const id = a.getAttribute('href');
-        const el = document.querySelector(id);
-        if(el){ e.preventDefault(); el.scrollIntoView({behavior:'smooth'}); }
-      });
-    });
-  </script>
 </body>
 </html>
