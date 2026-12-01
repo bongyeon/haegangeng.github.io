@@ -153,7 +153,6 @@
                 <article class="app">
                   <h3>하천 만곡도 산정</h3>
                   <ul class="ticks">
-                    <li>하천 중심선 도면에서 곡선 구간 자동 추출</li>
                     <li>구간별 만곡도(하천연장 ÷ 직선거리) 산정</li>
                     <li>만곡도 표시 도면(DXF)·엑셀 표 저장</li>
                   </ul>
@@ -192,7 +191,7 @@
                   <h3>수문자료 수집(ASOS·AWS·환경부)</h3>
                   <ul class="ticks">
                     <li>기상청 ASOS·AWS, 환경부 관측자료를 시간·일·월 단위로 수집</li>
-                    <li>연도별 누적 저장소 운영, 이미 받은 자료는 다시 받지 않음</li>
+                    <li>연도별 누적 저장소 운영</li>
                   </ul>
                   <figure><img src="assets/research/kma-climate.jpg" alt="수문자료 수집 앱 화면" width="1440" height="900" loading="lazy"></figure>
                 </article>
@@ -216,14 +215,13 @@
                     <li>지점빈도해석: 17개 분포, 3개 매개변수 추정법, 적합도 검정</li>
                     <li>지역빈도해석: L-모멘트, 지역 성장곡선</li>
                     <li>General형·전대수 6차 강우강도식</li>
-                    <li>환경부 RFAHD(2020-09) 절차를 R 없이 실행</li>
                   </ul>
                   <figure><img src="assets/research/rfahd.jpg" alt="연최대·빈도해석·강우강도식 앱 화면" width="1440" height="900" loading="lazy"></figure>
                 </article>
                 <article class="app">
                   <h3>산정지점별 빈도별 IDF</h3>
                   <ul class="ticks">
-                    <li>산정지점별 확률강우량표 입력(지속시간·빈도 자동 인식)</li>
+                    <li>산정지점별 확률강우량표 입력</li>
                     <li>빈도별 강우강도식 산정, 판독 결과 정리</li>
                   </ul>
                   <figure><img src="assets/research/idf.jpg" alt="산정지점별 빈도별 IDF 앱 화면" width="1440" height="900" loading="lazy"></figure>
@@ -269,7 +267,7 @@
                 <article class="app">
                   <h3>유역 특성인자 통합 산정</h3>
                   <ul class="ticks">
-                    <li>유역정보 도면 한 장으로 CN·하천 매개변수 동시 산정</li>
+                    <li>유역정보를 바탕으로 CN·하천 매개변수 동시 산정</li>
                     <li>Clark 도달시간·저류상수 산정</li>
                     <li>Muskingum K·x 산정</li>
                     <li>소유역 면적·구분, 지점별 제원 정리</li>
@@ -293,13 +291,8 @@
                 <article class="app">
                   <h3>HEC-1 관측소 확장 모드</h3>
                   <ul class="ticks">
-                    <li>공식 HEC-1 v4.1 한도: 총우량 관측소 70개, 기록 우량관측소 15개, 한 줄당 PT 10개·PR 5개</li>
+                    <li>공식 HEC-1 v4.1 한도: 총우량 관측소 70개, 기록 우량관측소 15개</li>
                     <li>파이썬 엔진 확장 모드: 관측소 개수 제한 없음(한도를 정하면 공식값 이상으로 설정)</li>
-                    <li>PT·PR 이어 쓰기 줄로 한 줄 한도를 넘는 관측소 입력, 대응 가중치(PW) 여러 줄 지원</li>
-                    <li>공식판에서 15번째 기록 관측소와 PB 자료가 서로 덮어쓰던 배열 분리</li>
-                    <li>실무 엑셀 입력 작성기도 한도 초과 관측소를 이어 쓰기 줄로 자동 작성</li>
-                    <li>공식과 의미가 다른 입력은 실행 기록·요약 엑셀 「관측소 확장」 시트에 표시</li>
-                    <li>한도 안 입력은 공식 실행 파일과 출력 전체 일치 확인</li>
                   </ul>
                 </article>
                 <article class="app">
@@ -322,7 +315,6 @@
                     <li>측점별 단면 배치, 하천 거리 기준 측점 번호 부여</li>
                     <li>교량·보 등 구조물 단면 반영</li>
                     <li>HEC-RAS 지형자료(g01)·프로젝트·검토용 도면, 문제 단면 요약 작성</li>
-                    <li>HEC-RAS 시험 계산으로 결과 생성 여부 확인</li>
                   </ul>
                   <figure><img src="assets/research/ras-g01.jpg" alt="측량 횡단 → HEC-RAS 지형자료 앱 화면" width="1440" height="900" loading="lazy"></figure>
                 </article>
@@ -455,14 +447,12 @@
                   <h3>재해영향평가 기초자료 수집</h3>
                   <ul class="ticks">
                     <li>사업구역·검토대상유역 경계로 기초자료 표·그림 일괄 수집</li>
-                    <li>기존 보고서 24건 분석으로 만든 32개 항목 목록 기준</li>
-                    <li>자료원·판본·수집일 기록, 수동 확인 항목 별도 표시</li>
                   </ul>
                 </article>
                 <article class="app">
                   <h3>재해연보 시군구별 자료</h3>
                   <ul class="ticks">
-                    <li>행정안전부 재해연보 최근 10판 수집</li>
+                    <li>행정안전부 재해연보 최근 10년자료 수집</li>
                     <li>시군구별 우심피해 현황 표 추출·검산, 연도별 정리</li>
                   </ul>
                 </article>
@@ -492,7 +482,6 @@
                   <h3>K-FRM 인벤토리 작성</h3>
                   <ul class="ticks">
                     <li>건물·인구·차량·농업 인벤토리 4종을 QGIS 없이 작성</li>
-                    <li>원시 공간·속성 자료를 읍면동 경계로 공간 안분</li>
                   </ul>
                   <figure><img src="assets/research/kfrm-inventory.jpg" alt="K-FRM 인벤토리 작성 앱 화면" width="1440" height="900" loading="lazy"></figure>
                 </article>
@@ -520,8 +509,8 @@
                 <article class="app">
                   <h3>기본계획·실시설계 측점 대응</h3>
                   <ul class="ticks">
-                    <li>평면도의 기본계획·실시설계 측점 짝짓기</li>
-                    <li>실시 측점에 계획하상고·구조물 표시, 계획법선 거리 치수</li>
+                    <li>평면도의 기본계획·실시설계 측점 매칭</li>
+                    <li>실시 측점에 계획하상고·구조물 표시</li>
                   </ul>
                 </article>
               </div>
